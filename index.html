@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FlashLearn</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="phone">
+
+<div class="header">
+<h2>📚 FlashLearn</h2>
+
+<button id="themeBtn">
+🌙
+</button>
+</div>
+
+<p id="progress"></p>
+
+<div class="card" id="card">
+
+<div class="front">
+<h3 id="question"></h3>
+</div>
+
+<div class="back">
+<p id="answer"></p>
+</div>
+
+</div>
+
+<div class="score">
+⭐ Score:
+<span id="score">0</span>
+</div>
+
+<div class="buttons">
+
+<button onclick="flipCard()">
+Reveal
+</button>
+
+<button onclick="prevCard()">
+⬅
+</button>
+
+<button onclick="nextCard()">
+➡
+</button>
+
+</div>
+
+<div class="add-card">
+
+<input
+type="text"
+id="newQuestion"
+placeholder="New Question">
+
+<input
+type="text"
+id="newAnswer"
+placeholder="New Answer">
+
+<button onclick="addCard()">
+Add Flashcard
+</button>
+
+</div>
+
+<p id="motivation"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
